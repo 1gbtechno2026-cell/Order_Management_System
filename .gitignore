@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+!.env.prod.example
+node_modules/
+__pycache__/
+*.log
+# Business data / working spreadsheets - never commit
+*.xlsx
+backups/

@@ -1,0 +1,9 @@
+{
+  "name": "ordermanagent",
+  "version": "1.0.0",
+  "description": "Ordering Data Management System — run `npm run dev` to start both backend and frontend.",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js"
+  }
+}

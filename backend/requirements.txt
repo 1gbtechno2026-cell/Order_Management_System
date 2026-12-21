@@ -1,0 +1,19 @@
+# Pinned to exact versions actually tested against (see `pip freeze` in venv) rather than
+# floors (">=") - a bare floor lets a fresh `pip install` on a new machine/deploy silently
+# pull a future release that's never been run against this codebase. Bump deliberately,
+# one package at a time, re-testing after each.
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+sqlalchemy==2.0.52
+psycopg[binary]==3.3.5
+pydantic==2.13.5
+pydantic-settings==2.15.0
+email-validator==2.3.0
+python-dotenv==1.2.3
+bcrypt==5.0.0
+python-jose[cryptography]==3.5.0
+python-multipart==0.0.32
+pandas==3.0.5
+openpyxl==3.1.5
+cryptography==50.0.1
+alembic==1.20.1
